@@ -1,0 +1,1 @@
+Projects that are too small/unfinished to deserve their own repo, but still interesting.

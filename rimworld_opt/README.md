@@ -1,0 +1,1 @@
+Optimization of the placement of workbenches in Rimworld; goal is to minimize distance from entrance to each workbench, accounting for walking speed reduction when walking over chairs/workbenches.
