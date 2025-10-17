@@ -2,8 +2,8 @@ In progress
 
 Optimal selection of spells for Noita. Currently, problem is abstracted s.t.
 
-Spells are only damaging
-They modify cast time by a constant
+- Spells are only damaging
+- They modify cast time by a constant
 
 Problem is to find the optimal selection of up to N spells to maximize DPS. Also accounts for recharge time.
 
